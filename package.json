@@ -1,0 +1,42 @@
+{
+  "name": "farmwallets",
+  "version": "1.1.0",
+  "description": "TON blockchain autonomous wallet scanner — generates seed phrases, checks on-chain balance/transactions, persists found wallets for recovery research",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "scanner": "SCANNER_ENABLED=true ts-node src/index.ts",
+    "cli": "ts-node src/cli.ts",
+    "test": "npm run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ton",
+    "blockchain",
+    "wallet",
+    "scanner",
+    "mnemonic",
+    "seed-phrase",
+    "recovery",
+    "bip39"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ton/crypto": "^3.3.0",
+    "@ton/ton": "^16.2.4",
+    "bip39": "^3.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/bip39": "^2.4.2",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
